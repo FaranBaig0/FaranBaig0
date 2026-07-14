@@ -1,21 +1,65 @@
-# 💫 About Me:
-Full-Stack Developer & AI Integrator<br><br>I am a Software Engineering student at The University of Lahore with a passion for building scalable web applications and exploring the frontiers of artificial intelligence. My technical journey is driven by hands-on creation—from architecting full-stack e-commerce platforms and social media networks to designing specialized digital product passport systems.<br><br>I thrive at the intersection of robust backend systems and smart AI pipelines. Whether I'm optimizing database schemas, building agentic AI workflows, or managing my own virtual private server setups, I love turning complex logic into seamless, user-centric digital experiences.<br><br>Core Tech Stack & Interests:<br><br>Frontend: React, Tailwind CSS, Modern UI/UX<br><br>Backend & DB: Node.js, Express, FastAPI, MySQL, Relational Database Design<br><br>AI & Engineering: LangGraph, Retrieval-Augmented Generation (RAG), Microservices<br><br>DevOps & Hosting: VPS Management, Server Deployment & Performance Tuning
+# Muhammad Faran Baig
 
+**Full-Stack Software Engineer | AI Systems Integrator | Backend & Infrastructure**
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.gg/2gHQsmNUa) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/faran._.baig) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/faranbaig) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:faranbaig007@gmail.com) 
+I design and ship production-grade full-stack systems — from relational schemas and API architecture to deployment and AI-assisted features. My work spans e-commerce platforms, real-time communication systems, AI microservices, and security-focused tooling, with a consistent focus on clean architecture, maintainability, and measurable performance.
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=FaranBaig0&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=FaranBaig0&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=FaranBaig0&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+Currently completing my Software Engineering degree at the University of Lahore (Class of 2026), while working as a full-stack developer and building a portfolio of deployed, production-style systems for freelance and agency clients.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+📍 Lahore, Pakistan &nbsp;|&nbsp; 📧 faranbaig007@gmail.com &nbsp;|&nbsp; 🔗 [LinkedIn](https://linkedin.com/in/faranbaig)
 
 ---
-[![](https://komarev.com/ghpvc/?username=FaranBaig0&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Core Expertise
+
+**Languages & Frameworks:** JavaScript/TypeScript, Python, C++, React, Node.js, Express.js, FastAPI
+**Data & Persistence:** MySQL, Sequelize, SQLite, relational schema design
+**AI & ML Systems:** LangGraph, Retrieval-Augmented Generation (RAG), ChromaDB, Qdrant, Groq (Llama 3.x, Whisper), agentic workflows
+**Real-Time Systems:** Socket.io, WebSockets, low-latency audio/voice pipelines
+**Infrastructure:** VPS provisioning, Nginx, Certbot/Let's Encrypt, Vercel, Netlify, Firebase
+**Security:** JWT auth, role-based access control, AES-256 encryption, XSS mitigation, OSINT tooling
+
+---
+
+## Selected Projects
+
+### 🩺 PetCare+ — Pet Healthcare Platform
+Cross-platform pet healthcare application: Flutter client, Node.js/Express/MySQL backend, deployed on a self-managed VPS behind Nginx with SSL. Integrated an AI customer-support assistant and symptom checker powered by Groq's Llama 3.3, grounded with a ChromaDB knowledge base for accurate, context-aware responses.
+`Flutter` `Node.js` `Express` `MySQL` `FastAPI` `Groq/Llama` `ChromaDB` `Nginx`
+
+### 🛍️ Pehnosh — E-Commerce Platform
+Full-featured e-commerce system with an admin dashboard covering analytics (Recharts), product management with Cloudinary image uploads, order management, and customer reviews — built with a mobile-responsive, production-oriented UI.
+`React` `Node.js` `MySQL` `Recharts` `Cloudinary`
+
+### 🎓 TARSX — Immersive STEM Education Platform
+Architected as Lead Software Architect & Backend Systems Engineer: a WebGL/Three.js-based immersive learning platform backed by a Node.js/Express gateway and a Python FastAPI AI microservice using LangGraph, Qdrant, and Llama 3.2 for intelligent tutoring.
+`Three.js` `WebGL` `Node.js` `FastAPI` `LangGraph` `Qdrant`
+
+### 💼 SwipeHire — Job Discovery Platform
+A Tinder-style job discovery platform for the Pakistani market, featuring a 10-table relational schema, JWT-secured Express/Node.js backend, real-time chat via Socket.io, and a React frontend with swipe gestures and match handling.
+`React` `Node.js` `Express` `MySQL` `Socket.io` `JWT`
+
+### 🌐 Universal Translator — Real-Time Voice Translation Overlay
+A bidirectional, real-time voice translation overlay for gaming, built with a Flutter Windows client and a Node.js backend. Combines Groq Whisper (speech-to-text), Llama 3.1 (translation), and Google TTS (synthesis) over a dual-WebSocket architecture tuned for ~1 second perceived latency.
+`Flutter` `Node.js` `WebSockets` `Groq Whisper` `Llama 3.1` `Google TTS`
+
+### 🛡️ Alpha Point Security — OSINT Portal
+A security-focused, single-file OSINT portal with corporate-style authentication, AES-256 encrypted Socket.io messaging, an OSINT tools dashboard, person-lookup capability, and an admin panel — implemented with JWT role-claim decoding and XSS sanitization.
+`Node.js` `Socket.io` `AES-256` `JWT` `XSS Hardening`
+
+---
+
+## GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.shion.dev/api?username=FaranBaig0&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
+![Streak Stats](https://streak-stats.demolab.com/?user=FaranBaig0&theme=dark&hide_border=false)
+![Top Languages](https://github-readme-stats.shion.dev/api/top-langs/?username=FaranBaig0&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+---
+
+[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/2gHQsmNUa)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/faran._.baig)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/faranbaig)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:faranbaig007@gmail.com)
+
+<sub>Profile views: ![](https://komarev.com/ghpvc/?username=FaranBaig0&icon=0&color=0)</sub>
